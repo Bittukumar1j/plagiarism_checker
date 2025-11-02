@@ -1,0 +1,44 @@
+name: plagiarism_checker
+description: "A plagiarism checker web app to detect AI or Human-generated content."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI and Icons
+  cupertino_icons: ^1.0.8
+
+  # HTTP Requests (Compatible version)
+  http: ^0.13.6
+
+  # File and Document Parsing
+  pdf_text: ^0.5.0
+  docx_to_text: ^1.0.1
+
+  # Responsive Layout Helpers
+  responsive_framework: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
